@@ -2,7 +2,8 @@
   --color-white: #ffffff;
   --color-dark: #3a3845;
 
-  --color-beige: #f7ccac;
+  --color-beige-100: #cac9cf;
+  --color-beige-200: #f7ccac;
 
   --color-brown-light: #c69b7b;
   --color-brown-dark: #826f66;
@@ -15,6 +16,10 @@
   --color-grey-700: #353e5c;
   --color-grey-800: #19213d;
 
+  --border: 1px solid var(--color-beige-100);
+
   --font-family-first: 'Inter', sans-serif;
   --font-family-second: 'EBGaramond', sans-serif;
+
+  --transition-duration: 0.2s;
 }

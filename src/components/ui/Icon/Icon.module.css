@@ -1,0 +1,4 @@
+.icon {
+  color: currentColor;
+  transition-duration: var(--transition-duration);
+}

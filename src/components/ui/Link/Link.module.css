@@ -1,0 +1,11 @@
+.link {
+  color: var(--color-dark);
+  font-size: 14px;
+  text-decoration: none;
+  transition-duration: var(--transition-duration);
+  padding: 4px 4px;
+
+  &:hover {
+    color: var(--color-brown-light);
+  }
+}

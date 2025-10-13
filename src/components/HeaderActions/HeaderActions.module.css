@@ -1,0 +1,16 @@
+.actions {
+  max-width: 152px;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

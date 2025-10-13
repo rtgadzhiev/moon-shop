@@ -1,0 +1,28 @@
+.header {
+  border-bottom: var(--border);
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 82px;
+  padding-block: 20px;
+}
+
+.logo {
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    justify-content: flex-end;
+    gap: 20px;
+  }
+
+  .logo {
+    width: 125px;
+    height: 33px;
+    margin-right: auto;
+  }
+}

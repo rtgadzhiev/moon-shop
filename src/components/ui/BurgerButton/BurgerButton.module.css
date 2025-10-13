@@ -1,0 +1,38 @@
+.burgerButton {
+  display: none;
+  position: relative;
+  width: 28px;
+  height: 28px;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 4px;
+
+  span {
+    position: absolute;
+    display: block;
+    top: 50%;
+    left: 5px;
+    width: 18px;
+    height: 2px;
+    background-color: var(--color-grey-700);
+    border-radius: 10px;
+    transform: translateY(-50%);
+
+    &:nth-child(1) {
+      transform: translateY(6px);
+    }
+
+    &:nth-child(3) {
+      transform: translateY(-8px);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .burgerButton {
+    display: block;
+    z-index: 200;
+  }
+}
